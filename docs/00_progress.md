@@ -14,8 +14,8 @@
 ## Status Fase
 - [x] **FASE 1 — Konsep & Bagan Akun** (Selesai & Disetujui User) → `docs/01_konsep_bagan_akun.md`
 - [x] **FASE 2 — Daftar Event (Kronologi 3 Bulan)** (Selesai & Disetujui User) → `docs/02_daftar_event.md`, `docs/02_matriks_cakupan.md`
-- [x] **FASE 3 — Jurnal & Data Master** (Selesai, Menunggu Persetujuan User) → `data/events.json`, `data/pendukung.json`, `docs/03_validasi.md`
-- [ ] **FASE 4 — Spreadsheet (.xlsx)**
+- [x] **FASE 3 — Jurnal & Data Master** (Selesai & Disetujui User) → `data/events.json`, `data/pendukung.json`, `docs/03_validasi.md`
+- [x] **FASE 4 — Spreadsheet (.xlsx)** (Selesai, Menunggu Persetujuan User) → `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx`
 - [ ] **FASE 5 — Naskah Cerita (.docx)**
 - [ ] **FASE 6 — Pemeriksaan Akhir**
 
@@ -36,3 +36,8 @@
 ## Catatan Fase 3
 - Sumber data tunggal `data/events.json` berisi 60 akun Bagan Akun, 40 event Jurnal Umum (`JU-01` s.d. `JU-40`), 4 event Jurnal Penyesuaian (`JP-01` s.d. `JP-04`), dan 4 Jurnal Penutup (`JPT-01` s.d. `JPT-04`).
 - Seluruh angka telah divalidasi otomatis (DR=CR, Kas & Kas Kecil selalu positif, Neraca Saldo seimbang Rp 2.750.600.000, Neraca Saldo Disesuaikan seimbang Rp 2.786.440.000, Laba Bersih Rp 103.060.000, Dividen Rp 30.000.000, Laba Ditahan Akhir Rp 73.060.000, Total Aset = Liabilitas + Ekuitas = Rp 2.275.560.000).
+
+## Catatan Fase 4
+- Workbook `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx` dibangun penuh menggunakan `officecli` dengan 15 *sheet*: `Bagan Akun`, `Kronologi Event`, `Jurnal Umum`, `Buku Besar`, `Neraca Saldo`, `Jurnal Penyesuaian`, `Neraca Saldo Disesuaikan`, `Jurnal Penutup`, `Laporan Laba Rugi`, `Laporan Perubahan Ekuitas`, `Laporan Posisi Keuangan`, `Pendukung Persediaan`, `Pendukung Aset Tetap`, `Pendukung Piutang`, dan `Pendukung Obligasi`.
+- Seluruh kalkulasi buku besar, neraca saldo, penyesuaian, penutup, laporan keuangan, dan rekonsiliasi sheet pendukung menggunakan formula dinamis (`SUMIFS`, `SUM`, `IF`, referensi lintas *sheet*), format Rupiah, *freeze panes*, lebar kolom eksplisit (bebas `###`), dan tata letak cetak lanskap.
+- Validasi OpenXML (`officecli validate`), cek *issues* (0 temuan), cek error formula (`#REF!`, `#DIV/0!`, `#VALUE!`, `#NAME?`, `#N/A` = 0), dan evaluasi *cached/computed value* lulus 100%.
