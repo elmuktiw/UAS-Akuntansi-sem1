@@ -16,8 +16,8 @@
 - [x] **FASE 2 — Daftar Event (Kronologi 3 Bulan)** (Selesai & Disetujui User) → `docs/02_daftar_event.md`, `docs/02_matriks_cakupan.md`
 - [x] **FASE 3 — Jurnal & Data Master** (Selesai & Disetujui User) → `data/events.json`, `data/pendukung.json`, `docs/03_validasi.md`
 - [x] **FASE 4 — Spreadsheet (.xlsx)** (Selesai & Disetujui User) → `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx`
-- [x] **FASE 5 — Naskah Cerita (.docx)** (Selesai, Menunggu Persetujuan User) → `output/PT_Oka_Oke_Entertainment_Naskah_Cerita.docx`
-- [ ] **FASE 6 — Pemeriksaan Akhir**
+- [x] **FASE 5 — Naskah Cerita (.docx)** (Selesai & Disetujui User) → `output/PT_Oka_Oke_Entertainment_Naskah_Cerita.docx`
+- [x] **FASE 6 — Pemeriksaan Akhir** (Selesai) → `docs/06_pemeriksaan_akhir.md`
 
 ## Keputusan & Asumsi yang Disetujui User (dari Konfirmasi Fase 1 & 2)
 1. **Denda keterlambatan pembayaran kepada pembeli (anda adalah penjual) [Opsi 1.b]:** Perusahaan selaku penjual mengenakan denda keterlambatan pembayaran kepada pembeli, sehingga dicatat sebagai **Pendapatan Denda** (`4201 Pendapatan Denda dan Lain-lain`), sedangkan *"Denda keterlambatan pembayaran dari penjual (anda adalah pembeli)"* dicatat sebagai **Beban Denda Keterlambatan** (`7103`).
@@ -45,3 +45,6 @@
 ## Catatan Fase 5
 - Naskah cerita `output/PT_Oka_Oke_Entertainment_Naskah_Cerita.docx` dibangun penuh menggunakan `officecli` mengikuti struktur contoh format dosen: Cover (placeholder logo/gambar, tim konseptor, nama PT, tagline, kantor pusat), Daftar Isi (TOC dinamis `levels=1-2` + `updateFields=true`), Profil Perusahaan, Bagan Akun (60 akun), Event (44 kronologi), Pemrosesan Event (Event 1–40 lengkap dengan narasi, tabel Jurnal, dan tabel Buku Besar Debit/Kredit dengan saldo berjalan `RB`), Jurnal Penyesuaian (`JP-01`–`JP-04` + posting), Jurnal Penutup (`JPT-01`–`JPT-04` + posting), Laporan Keuangan (Laba Rugi, Perubahan Ekuitas, Posisi Keuangan, tanpa Catatan atas Laporan Keuangan), dan Profil Penyusun / Back Cover (placeholder foto).
 - Menggunakan heading bertingkat (`Heading 1`: 9, `Heading 2`: 49, `Heading 3`: 88), penomoran halaman dinamis (`Halaman [PAGE] dari [NUMPAGES]`, ditekan di halaman cover), satu font konsisten (`Calibri`), 282 tabel terformat rapi, serta lulus *Delivery Gate* (`validate` 0 error, `0` kebocoran token, field `PAGE` & `TOC` aktif).
+
+## Catatan Fase 6 (Selesai 100%)
+- Pemeriksaan akhir selesai pada `docs/06_pemeriksaan_akhir.md`: seluruh angka laporan keuangan pada `.docx`, `.xlsx`, dan `events.json` cocok 100% (selisih Rp 0), matriks cakupan soal 50/50 (100%), seluruh 44 tanggal berada di antara `2026-09-01` dan `2026-11-30` secara kronologis, daftar asumsi lengkap terdokumentasi, dan tersedia ringkasan Q&A persiapan konfirmasi dosen.
