@@ -15,8 +15,8 @@
 - [x] **FASE 1 — Konsep & Bagan Akun** (Selesai & Disetujui User) → `docs/01_konsep_bagan_akun.md`
 - [x] **FASE 2 — Daftar Event (Kronologi 3 Bulan)** (Selesai & Disetujui User) → `docs/02_daftar_event.md`, `docs/02_matriks_cakupan.md`
 - [x] **FASE 3 — Jurnal & Data Master** (Selesai & Disetujui User) → `data/events.json`, `data/pendukung.json`, `docs/03_validasi.md`
-- [x] **FASE 4 — Spreadsheet (.xlsx)** (Selesai, Menunggu Persetujuan User) → `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx`
-- [ ] **FASE 5 — Naskah Cerita (.docx)**
+- [x] **FASE 4 — Spreadsheet (.xlsx)** (Selesai & Disetujui User) → `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx`
+- [x] **FASE 5 — Naskah Cerita (.docx)** (Selesai, Menunggu Persetujuan User) → `output/PT_Oka_Oke_Entertainment_Naskah_Cerita.docx`
 - [ ] **FASE 6 — Pemeriksaan Akhir**
 
 ## Keputusan & Asumsi yang Disetujui User (dari Konfirmasi Fase 1 & 2)
@@ -41,3 +41,7 @@
 - Workbook `output/PT_Oka_Oke_Entertainment_Akuntansi.xlsx` dibangun penuh menggunakan `officecli` dengan 15 *sheet*: `Bagan Akun`, `Kronologi Event`, `Jurnal Umum`, `Buku Besar`, `Neraca Saldo`, `Jurnal Penyesuaian`, `Neraca Saldo Disesuaikan`, `Jurnal Penutup`, `Laporan Laba Rugi`, `Laporan Perubahan Ekuitas`, `Laporan Posisi Keuangan`, `Pendukung Persediaan`, `Pendukung Aset Tetap`, `Pendukung Piutang`, dan `Pendukung Obligasi`.
 - Seluruh kalkulasi buku besar, neraca saldo, penyesuaian, penutup, laporan keuangan, dan rekonsiliasi sheet pendukung menggunakan formula dinamis (`SUMIFS`, `SUM`, `IF`, referensi lintas *sheet*), format Rupiah, *freeze panes*, lebar kolom eksplisit (bebas `###`), dan tata letak cetak lanskap.
 - Validasi OpenXML (`officecli validate`), cek *issues* (0 temuan), cek error formula (`#REF!`, `#DIV/0!`, `#VALUE!`, `#NAME?`, `#N/A` = 0), dan evaluasi *cached/computed value* lulus 100%.
+
+## Catatan Fase 5
+- Naskah cerita `output/PT_Oka_Oke_Entertainment_Naskah_Cerita.docx` dibangun penuh menggunakan `officecli` mengikuti struktur contoh format dosen: Cover (placeholder logo/gambar, tim konseptor, nama PT, tagline, kantor pusat), Daftar Isi (TOC dinamis `levels=1-2` + `updateFields=true`), Profil Perusahaan, Bagan Akun (60 akun), Event (44 kronologi), Pemrosesan Event (Event 1–40 lengkap dengan narasi, tabel Jurnal, dan tabel Buku Besar Debit/Kredit dengan saldo berjalan `RB`), Jurnal Penyesuaian (`JP-01`–`JP-04` + posting), Jurnal Penutup (`JPT-01`–`JPT-04` + posting), Laporan Keuangan (Laba Rugi, Perubahan Ekuitas, Posisi Keuangan, tanpa Catatan atas Laporan Keuangan), dan Profil Penyusun / Back Cover (placeholder foto).
+- Menggunakan heading bertingkat (`Heading 1`: 9, `Heading 2`: 49, `Heading 3`: 88), penomoran halaman dinamis (`Halaman [PAGE] dari [NUMPAGES]`, ditekan di halaman cover), satu font konsisten (`Calibri`), 282 tabel terformat rapi, serta lulus *Delivery Gate* (`validate` 0 error, `0` kebocoran token, field `PAGE` & `TOC` aktif).
