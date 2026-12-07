@@ -1,0 +1,533 @@
+{
+    "perusahaan":  "PT Oka-Oke Entertainment",
+    "periode":  "1 September 2026 - 30 November 2026",
+    "persediaan":  {
+                       "selective_costing":  {
+                                                 "akun":  "1121",
+                                                 "nama_produk":  "Mixer Digital Pro 32-Ch",
+                                                 "mutasi":  [
+                                                                {
+                                                                    "tanggal":  "2026-09-11",
+                                                                    "event":  11,
+                                                                    "jenis":  "Beli",
+                                                                    "keterangan":  "Batch 1 (#MDP-001, #002, #003)",
+                                                                    "qty":  3,
+                                                                    "harga_satuan":  null,
+                                                                    "total":  55500000,
+                                                                    "saldo_qty":  3,
+                                                                    "saldo_nilai":  55500000
+                                                                },
+                                                                {
+                                                                    "tanggal":  "2026-09-14",
+                                                                    "event":  13,
+                                                                    "jenis":  "Jual",
+                                                                    "keterangan":  "Keluar #MDP-002 (CV Harmoni)",
+                                                                    "qty":  -1,
+                                                                    "harga_satuan":  18500000,
+                                                                    "total":  -18500000,
+                                                                    "saldo_qty":  2,
+                                                                    "saldo_nilai":  37000000
+                                                                },
+                                                                {
+                                                                    "tanggal":  "2026-10-05",
+                                                                    "event":  22,
+                                                                    "jenis":  "Beli",
+                                                                    "keterangan":  "Batch 3 (#MDP-004, #005)",
+                                                                    "qty":  2,
+                                                                    "harga_satuan":  null,
+                                                                    "total":  39500000,
+                                                                    "saldo_qty":  4,
+                                                                    "saldo_nilai":  76500000
+                                                                },
+                                                                {
+                                                                    "tanggal":  "2026-10-15",
+                                                                    "event":  26,
+                                                                    "jenis":  "Jual",
+                                                                    "keterangan":  "Keluar #MDP-001 (Hybrid Event)",
+                                                                    "qty":  -1,
+                                                                    "harga_satuan":  18000000,
+                                                                    "total":  -18000000,
+                                                                    "saldo_qty":  3,
+                                                                    "saldo_nilai":  58500000
+                                                                },
+                                                                {
+                                                                    "tanggal":  "2026-11-30",
+                                                                    "event":  42,
+                                                                    "jenis":  "Opname",
+                                                                    "keterangan":  "Stock opname fisik sesuai (0 selisih)",
+                                                                    "qty":  0,
+                                                                    "harga_satuan":  0,
+                                                                    "total":  0,
+                                                                    "saldo_qty":  3,
+                                                                    "saldo_nilai":  58500000
+                                                                }
+                                                            ],
+                                                 "rincian_saldo_akhir":  [
+                                                                             {
+                                                                                 "kode_unit":  "#MDP-003",
+                                                                                 "harga_perolehan":  19000000
+                                                                             },
+                                                                             {
+                                                                                 "kode_unit":  "#MDP-004",
+                                                                                 "harga_perolehan":  19500000
+                                                                             },
+                                                                             {
+                                                                                 "kode_unit":  "#MDP-005",
+                                                                                 "harga_perolehan":  20000000
+                                                                             }
+                                                                         ],
+                                                 "saldo_akhir_nilai":  58500000
+                                             },
+                       "fifo":  {
+                                    "akun":  "1122",
+                                    "nama_produk":  "Speaker Aktif 15-Inch",
+                                    "mutasi":  [
+                                                   {
+                                                       "tanggal":  "2026-09-11",
+                                                       "event":  11,
+                                                       "jenis":  "Beli",
+                                                       "keterangan":  "Batch 1",
+                                                       "qty":  10,
+                                                       "harga_satuan":  4000000,
+                                                       "total":  40000000,
+                                                       "saldo_qty":  10,
+                                                       "saldo_nilai":  40000000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-09-14",
+                                                       "event":  13,
+                                                       "jenis":  "Jual",
+                                                       "keterangan":  "Jual ke CV Harmoni (Batch 1)",
+                                                       "qty":  -4,
+                                                       "harga_satuan":  4000000,
+                                                       "total":  -16000000,
+                                                       "saldo_qty":  6,
+                                                       "saldo_nilai":  24000000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-09-16",
+                                                       "event":  14,
+                                                       "jenis":  "Beli",
+                                                       "keterangan":  "Batch 2 (sebelum diskon)",
+                                                       "qty":  10,
+                                                       "harga_satuan":  4500000,
+                                                       "total":  45000000,
+                                                       "saldo_qty":  16,
+                                                       "saldo_nilai":  69000000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-09-23",
+                                                       "event":  17,
+                                                       "jenis":  "Diskon Beli",
+                                                       "keterangan":  "Potongan 2% Batch 2 -\u003e Rp 4.410.000/unit",
+                                                       "qty":  0,
+                                                       "harga_satuan":  -90000,
+                                                       "total":  -900000,
+                                                       "saldo_qty":  16,
+                                                       "saldo_nilai":  68100000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-10-08",
+                                                       "event":  23,
+                                                       "jenis":  "Jual",
+                                                       "keterangan":  "EO Dinamika (6 @4jt + 4 @4,41jt)",
+                                                       "qty":  -10,
+                                                       "harga_satuan":  null,
+                                                       "total":  -41640000,
+                                                       "saldo_qty":  6,
+                                                       "saldo_nilai":  26460000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-11-06",
+                                                       "event":  33,
+                                                       "jenis":  "Beli",
+                                                       "keterangan":  "Batch 4",
+                                                       "qty":  8,
+                                                       "harga_satuan":  4800000,
+                                                       "total":  38400000,
+                                                       "saldo_qty":  14,
+                                                       "saldo_nilai":  64860000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-11-06",
+                                                       "event":  33,
+                                                       "jenis":  "Jual",
+                                                       "keterangan":  "PT Panggung Jaya (5 @4,41jt)",
+                                                       "qty":  -5,
+                                                       "harga_satuan":  4410000,
+                                                       "total":  -22050000,
+                                                       "saldo_qty":  9,
+                                                       "saldo_nilai":  42810000
+                                                   },
+                                                   {
+                                                       "tanggal":  "2026-11-30",
+                                                       "event":  42,
+                                                       "jenis":  "Opname",
+                                                       "keterangan":  "Penyesuaian hilang 1 unit tertua (@4,41jt)",
+                                                       "qty":  -1,
+                                                       "harga_satuan":  4410000,
+                                                       "total":  -4410000,
+                                                       "saldo_qty":  8,
+                                                       "saldo_nilai":  38400000
+                                                   }
+                                               ],
+                                    "saldo_akhir_nilai":  38400000
+                                },
+                       "moving_average":  {
+                                              "akun":  "1123",
+                                              "nama_produk":  "Mikrofon Studio Kondensor",
+                                              "mutasi":  [
+                                                             {
+                                                                 "tanggal":  "2026-09-11",
+                                                                 "event":  11,
+                                                                 "jenis":  "Beli",
+                                                                 "keterangan":  "Batch 1",
+                                                                 "qty":  20,
+                                                                 "harga_satuan":  1200000,
+                                                                 "total":  24000000,
+                                                                 "saldo_qty":  20,
+                                                                 "avg_cost":  1200000,
+                                                                 "saldo_nilai":  24000000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-09-16",
+                                                                 "event":  14,
+                                                                 "jenis":  "Beli",
+                                                                 "keterangan":  "Batch 2",
+                                                                 "qty":  20,
+                                                                 "harga_satuan":  1500000,
+                                                                 "total":  30000000,
+                                                                 "saldo_qty":  40,
+                                                                 "avg_cost":  1350000,
+                                                                 "saldo_nilai":  54000000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-09-23",
+                                                                 "event":  17,
+                                                                 "jenis":  "Diskon Beli",
+                                                                 "keterangan":  "Diskon 2% Batch 2 (-Rp 600.000)",
+                                                                 "qty":  0,
+                                                                 "harga_satuan":  null,
+                                                                 "total":  -600000,
+                                                                 "saldo_qty":  40,
+                                                                 "avg_cost":  1335000,
+                                                                 "saldo_nilai":  53400000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-09-25",
+                                                                 "event":  18,
+                                                                 "jenis":  "Jual",
+                                                                 "keterangan":  "Jual ke Studio Nada",
+                                                                 "qty":  -10,
+                                                                 "harga_satuan":  1335000,
+                                                                 "total":  -13350000,
+                                                                 "saldo_qty":  30,
+                                                                 "avg_cost":  1335000,
+                                                                 "saldo_nilai":  40050000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-10-05",
+                                                                 "event":  22,
+                                                                 "jenis":  "Beli",
+                                                                 "keterangan":  "Batch 3",
+                                                                 "qty":  20,
+                                                                 "harga_satuan":  1600000,
+                                                                 "total":  32000000,
+                                                                 "saldo_qty":  50,
+                                                                 "avg_cost":  1441000,
+                                                                 "saldo_nilai":  72050000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-10-08",
+                                                                 "event":  23,
+                                                                 "jenis":  "Jual",
+                                                                 "keterangan":  "Jual ke EO Dinamika",
+                                                                 "qty":  -20,
+                                                                 "harga_satuan":  1441000,
+                                                                 "total":  -28820000,
+                                                                 "saldo_qty":  30,
+                                                                 "avg_cost":  1441000,
+                                                                 "saldo_nilai":  43230000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-11-06",
+                                                                 "event":  33,
+                                                                 "jenis":  "Beli",
+                                                                 "keterangan":  "Batch 4",
+                                                                 "qty":  10,
+                                                                 "harga_satuan":  1677000,
+                                                                 "total":  16770000,
+                                                                 "saldo_qty":  40,
+                                                                 "avg_cost":  1500000,
+                                                                 "saldo_nilai":  60000000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-11-06",
+                                                                 "event":  33,
+                                                                 "jenis":  "Jual",
+                                                                 "keterangan":  "Jual ke PT Panggung Jaya",
+                                                                 "qty":  -10,
+                                                                 "harga_satuan":  1500000,
+                                                                 "total":  -15000000,
+                                                                 "saldo_qty":  30,
+                                                                 "avg_cost":  1500000,
+                                                                 "saldo_nilai":  45000000
+                                                             },
+                                                             {
+                                                                 "tanggal":  "2026-11-30",
+                                                                 "event":  42,
+                                                                 "jenis":  "Opname",
+                                                                 "keterangan":  "Penyesuaian hilang 1 unit",
+                                                                 "qty":  -1,
+                                                                 "harga_satuan":  1500000,
+                                                                 "total":  -1500000,
+                                                                 "saldo_qty":  29,
+                                                                 "avg_cost":  1500000,
+                                                                 "saldo_nilai":  43500000
+                                                             }
+                                                         ],
+                                              "saldo_akhir_nilai":  43500000
+                                          },
+                       "total_persediaan_akhir":  140400000
+                   },
+    "analisis_diskon_pembelian":  {
+                                      "event_referensi":  14,
+                                      "event_realisasi":  17,
+                                      "pemasok":  "PT Suara Prima",
+                                      "nilai_faktur":  75000000,
+                                      "syarat_kredit":  "2/10, n/30",
+                                      "nilai_diskon":  1500000,
+                                      "kas_jika_ambil_diskon":  73500000,
+                                      "tambahan_hari_kredit":  20,
+                                      "biaya_efektif_tahunan_sederhana_persen":  36.73,
+                                      "biaya_efektif_tahunan_majemuk_persen":  44.59,
+                                      "oportunitas_alternatif":  "Deposito / Reksa Dana Pasar Uang jangka pendek (imbal hasil 10% per tahun)",
+                                      "imbal_hasil_oportunitas_20_hari":  408333,
+                                      "selisih_keuntungan_ambil_diskon":  1091667,
+                                      "keputusan":  "DIAMBIL (Mengambil diskon 2% karena EAC 36,73% p.a. jauh lebih tinggi daripada return oportunitas 10% p.a.)"
+                                  },
+    "analisis_umur_piutang":  {
+                                  "tanggal":  "2026-11-30",
+                                  "rincian_pelanggan":  [
+                                                            {
+                                                                "pelanggan":  "PT Panggung Jaya",
+                                                                "tanggal_faktur":  "2026-11-06",
+                                                                "jatuh_tempo":  "2026-12-06",
+                                                                "kategori_umur":  "Belum Jatuh Tempo",
+                                                                "saldo":  56000000,
+                                                                "persen_tak_tertagih":  2,
+                                                                "estimasi_ckp":  1120000
+                                                            },
+                                                            {
+                                                                "pelanggan":  "Agensi Kreatif Jogja",
+                                                                "tanggal_faktur":  "2026-11-10",
+                                                                "jatuh_tempo":  "2026-12-10",
+                                                                "kategori_umur":  "Belum Jatuh Tempo",
+                                                                "saldo":  10000000,
+                                                                "persen_tak_tertagih":  2,
+                                                                "estimasi_ckp":  200000
+                                                            },
+                                                            {
+                                                                "pelanggan":  "EO Dinamika",
+                                                                "tanggal_faktur":  "2026-10-08",
+                                                                "jatuh_tempo":  "2026-11-07",
+                                                                "kategori_umur":  "Menunggak 1-30 Hari (23 hari)",
+                                                                "saldo":  107000000,
+                                                                "persen_tak_tertagih":  5,
+                                                                "estimasi_ckp":  5350000
+                                                            },
+                                                            {
+                                                                "pelanggan":  "PT Karya Indah",
+                                                                "tanggal_faktur":  "2026-09-25",
+                                                                "jatuh_tempo":  "2026-10-25",
+                                                                "kategori_umur":  "Menunggak 31-60 Hari (36 hari)",
+                                                                "saldo":  32000000,
+                                                                "persen_tak_tertagih":  25,
+                                                                "estimasi_ckp":  8000000
+                                                            }
+                                                        ],
+                                  "total_piutang":  205000000,
+                                  "target_ckp":  14670000,
+                                  "ckp_sebelum_penyesuaian":  12000000,
+                                  "penyesuaian_beban_kerugian_piutang":  2670000,
+                                  "nilai_realisasi_bersih":  190330000
+                              },
+    "aset_tetap_sda_tak_berwujud":  {
+                                        "kebijakan_waktu":  "Perolehan tgl 1-15 dihitung penuh bulan berjalan; pelepasan sebelum akhir bulan (tgl 22 Nov) dihitung bulan penuh terpakai (Sep \u0026 Okt = 2 bulan) untuk metode waktu, dan jam riil untuk jam pemakaian.",
+                                        "tanah":  [
+                                                      {
+                                                          "nama":  "Tanah Kavling A (Kantor Pusat)",
+                                                          "perolehan":  450000000,
+                                                          "status":  "Aktif (Tidak Disusutkan)",
+                                                          "saldo_akhir":  450000000
+                                                      },
+                                                      {
+                                                          "nama":  "Tanah Kavling B (Eks-Gudang)",
+                                                          "perolehan":  150000000,
+                                                          "status":  "Dijual 22 Nov seharga Rp 175.000.000 (Untung Rp 25.000.000)",
+                                                          "saldo_akhir":  0
+                                                      }
+                                                  ],
+                                        "aset_disusutkan":  [
+                                                                {
+                                                                    "kode":  "GL-1",
+                                                                    "kelompok":  "Gedung dan Bangunan",
+                                                                    "nama":  "Gedung Kantor Pusat \u0026 Studio Solo",
+                                                                    "metode":  "Garis Lurus",
+                                                                    "harga_awal":  600000000,
+                                                                    "perbaikan_26_okt":  64000000,
+                                                                    "residu":  120000000,
+                                                                    "umur_awal":  "240 bulan",
+                                                                    "umur_revisi":  "300 bulan (per 1 Nov)",
+                                                                    "penyusutan_sep_okt":  4000000,
+                                                                    "penyusutan_nov":  1800000,
+                                                                    "total_penyusutan":  5800000,
+                                                                    "status":  "Aktif",
+                                                                    "nilai_buku_akhir":  658200000
+                                                                },
+                                                                {
+                                                                    "kode":  "GL-2",
+                                                                    "kelompok":  "Perlengkapan Kantor",
+                                                                    "nama":  "Set Furnitur Kantor Utama",
+                                                                    "metode":  "Garis Lurus",
+                                                                    "harga_awal":  48000000,
+                                                                    "perbaikan_26_okt":  7800000,
+                                                                    "residu":  4800000,
+                                                                    "umur_awal":  "48 bulan",
+                                                                    "umur_revisi":  "60 bulan (per 1 Nov)",
+                                                                    "penyusutan_sep_okt":  1800000,
+                                                                    "penyusutan_nov":  820000,
+                                                                    "total_penyusutan":  2620000,
+                                                                    "status":  "Aktif",
+                                                                    "nilai_buku_akhir":  53180000
+                                                                },
+                                                                {
+                                                                    "kode":  "JP-1",
+                                                                    "kelompok":  "Peralatan dan Mesin",
+                                                                    "nama":  "Mesin Genset Silent 60 kVA",
+                                                                    "metode":  "Jam Pemakaian",
+                                                                    "harga_awal":  90000000,
+                                                                    "perbaikan_26_okt":  16000000,
+                                                                    "residu":  10000000,
+                                                                    "umur_awal":  "8.000 jam (Rp 10.000/jam)",
+                                                                    "umur_revisi":  "Sisa 10.400 jam (Rp 9.000/jam)",
+                                                                    "penyusutan_sep_okt":  2400000,
+                                                                    "penyusutan_nov":  1350000,
+                                                                    "total_penyusutan":  3750000,
+                                                                    "status":  "Aktif",
+                                                                    "nilai_buku_akhir":  102250000
+                                                                },
+                                                                {
+                                                                    "kode":  "JP-2",
+                                                                    "kelompok":  "Peralatan dan Mesin",
+                                                                    "nama":  "Unit Tata Suara \u0026 Lighting Portable",
+                                                                    "metode":  "Jam Pemakaian",
+                                                                    "harga_awal":  60000000,
+                                                                    "perbaikan_26_okt":  0,
+                                                                    "residu":  6000000,
+                                                                    "umur_awal":  "3.000 jam (Rp 18.000/jam)",
+                                                                    "umur_revisi":  "-",
+                                                                    "penyusutan_sep_okt":  4500000,
+                                                                    "penyusutan_nov":  0,
+                                                                    "total_penyusutan":  4500000,
+                                                                    "status":  "Dijual 22 Nov Rp 58.000.000 (Untung Rp 2.500.000)",
+                                                                    "nilai_buku_akhir":  0
+                                                                },
+                                                                {
+                                                                    "kode":  "DD-1",
+                                                                    "kelompok":  "Gedung dan Bangunan",
+                                                                    "nama":  "Bangunan Booth Studio Kontainer",
+                                                                    "metode":  "Depresiasi Dipercepat (DDB 50%/thn)",
+                                                                    "harga_awal":  120000000,
+                                                                    "perbaikan_26_okt":  0,
+                                                                    "residu":  10000000,
+                                                                    "umur_awal":  "4 tahun (DDB 50%)",
+                                                                    "umur_revisi":  "-",
+                                                                    "penyusutan_sep_okt":  10000000,
+                                                                    "penyusutan_nov":  0,
+                                                                    "total_penyusutan":  10000000,
+                                                                    "status":  "Dijual 22 Nov Rp 105.000.000 (Rugi Rp 5.000.000)",
+                                                                    "nilai_buku_akhir":  0
+                                                                },
+                                                                {
+                                                                    "kode":  "DD-2",
+                                                                    "kelompok":  "Perlengkapan Kantor",
+                                                                    "nama":  "Perangkat AC \u0026 Tata Udara Kantor",
+                                                                    "metode":  "Depresiasi Dipercepat (DDB 50%/thn)",
+                                                                    "harga_awal":  36000000,
+                                                                    "perbaikan_26_okt":  0,
+                                                                    "residu":  3000000,
+                                                                    "umur_awal":  "4 tahun (DDB 50%)",
+                                                                    "umur_revisi":  "-",
+                                                                    "penyusutan_sep_okt":  3000000,
+                                                                    "penyusutan_nov":  0,
+                                                                    "total_penyusutan":  3000000,
+                                                                    "status":  "Dihapus 22 Nov Rp 0 (Rugi Rp 33.000.000)",
+                                                                    "nilai_buku_akhir":  0
+                                                                }
+                                                            ],
+                                        "sumber_daya_alam":  {
+                                                                 "nama":  "Hak Kuari Batu Alam Dekoratif \u0026 Kayu Produksi",
+                                                                 "harga_perolehan":  180000000,
+                                                                 "residu":  0,
+                                                                 "estimasi_kapasitas_unit":  12000,
+                                                                 "tarif_deplesi_per_unit":  15000,
+                                                                 "unit_diambil":  400,
+                                                                 "beban_deplesi":  6000000,
+                                                                 "nilai_buku_akhir":  174000000
+                                                             },
+                                        "aset_tak_berwujud":  {
+                                                                  "nama":  "Lisensi Software Manajemen Event \u0026 Hak Cipta Merek",
+                                                                  "harga_perolehan":  72000000,
+                                                                  "masa_manfaat_bulan":  36,
+                                                                  "amortisasi_per_bulan":  2000000,
+                                                                  "bulan_terpakai":  3,
+                                                                  "beban_amortisasi":  6000000,
+                                                                  "nilai_buku_akhir":  66000000
+                                                              }
+                                    },
+    "obligasi":  {
+                     "nominal":  300000000,
+                     "harga_terbit":  288000000,
+                     "diskon_awal":  12000000,
+                     "tenor_bulan":  12,
+                     "kupon_tahunan_persen":  12,
+                     "kupon_bulanan":  3000000,
+                     "amortisasi_diskon_bulanan":  1000000,
+                     "beban_bunga_bulanan":  4000000,
+                     "jadwal":  [
+                                    {
+                                        "periode":  "Bulan 1 (30 Sep 2026)",
+                                        "kupon_kas":  3000000,
+                                        "amortisasi_diskon":  1000000,
+                                        "beban_bunga":  4000000,
+                                        "sisa_diskon":  11000000,
+                                        "nilai_tercatat":  289000000
+                                    },
+                                    {
+                                        "periode":  "Bulan 2 (30 Okt 2026)",
+                                        "kupon_kas":  3000000,
+                                        "amortisasi_diskon":  1000000,
+                                        "beban_bunga":  4000000,
+                                        "sisa_diskon":  10000000,
+                                        "nilai_tercatat":  290000000
+                                    },
+                                    {
+                                        "periode":  "Bulan 3 (27 Nov 2026 - sebelum pelunasan)",
+                                        "kupon_kas":  3000000,
+                                        "amortisasi_diskon":  1000000,
+                                        "beban_bunga":  4000000,
+                                        "sisa_diskon":  9000000,
+                                        "nilai_tercatat":  291000000
+                                    }
+                                ],
+                     "pelunasan_dipercepat":  {
+                                                  "tanggal":  "2026-11-27",
+                                                  "harga_penarikan_98_persen":  294000000,
+                                                  "nilai_tercatat":  291000000,
+                                                  "kerugian_pelunasan":  3000000,
+                                                  "saldo_akhir_obligasi":  0,
+                                                  "saldo_akhir_diskon":  0
+                                              }
+                 }
+}
